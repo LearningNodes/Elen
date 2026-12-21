@@ -1,7 +1,7 @@
 # Elen hosted MCP (FX-3). Build order respects file: dependencies.
 # better-sqlite3: node:20-slim includes build tooling via apt when needed;
 # prebuilds usually satisfy linux/x64 so native compile is often unnecessary.
-FROM node:20-slim AS build
+FROM node:22-slim AS build
 WORKDIR /app
 
 # Copy manifests + lockfiles first (no root package.json — monorepo packages only)
@@ -26,7 +26,7 @@ RUN cd packages/core && npm run build \
  && cd ../mcp-server && npm run build
 # consolidator has no build step
 
-FROM node:20-slim
+FROM node:22-slim
 WORKDIR /app
 ENV NODE_ENV=production
 RUN useradd -m -u 10001 elen
