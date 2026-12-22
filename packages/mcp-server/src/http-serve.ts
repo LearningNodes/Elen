@@ -30,9 +30,9 @@ const NOTICE_TOOLS = new Set(['elen_suggest', 'elen_expand', 'elen_list']);
 function packageVersion(): string {
   try {
     const pkg = JSON.parse(readFileSync(join(__dirname, '..', 'package.json'), 'utf8')) as { version?: string };
-    return pkg.version || '0.4.0';
+    return pkg.version || '0.5.0';
   } catch {
-    return '0.4.0';
+    return '0.5.0';
   }
 }
 

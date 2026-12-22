@@ -79,7 +79,7 @@ Requires Node.js 22.14 or newer.
   "mcpServers": {
     "elen": {
       "command": "npx",
-      "args": ["-y", "@learningnodes/elen-mcp@0.4.0"]
+      "args": ["-y", "@learningnodes/elen-mcp@0.5.0"]
     }
   }
 }
@@ -179,7 +179,7 @@ The Elen Workstation is a visual dashboard for your decision network at [app.ele
   "mcpServers": {
     "elen": {
       "command": "npx",
-      "args": ["-y", "@learningnodes/elen-mcp@0.4.0"],
+      "args": ["-y", "@learningnodes/elen-mcp@0.5.0"],
       "env": {
         "ELEN_LOCAL_API": "true"
       }
@@ -236,7 +236,7 @@ Same config for all:
   "mcpServers": {
     "elen": {
       "command": "npx",
-      "args": ["-y", "@learningnodes/elen-mcp@0.4.0"]
+      "args": ["-y", "@learningnodes/elen-mcp@0.5.0"]
     }
   }
 }

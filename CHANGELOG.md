@@ -2,7 +2,7 @@
 
 All notable changes to Elen packages are documented here.
 
-## Unreleased
+## 0.5.0 — 2026-12-22
 
 ### Changed
 
@@ -12,6 +12,16 @@ All notable changes to Elen packages are documented here.
 ### Added
 
 - **CI**: the tests run on Linux, Windows and macOS with Node.js 22, 24 and 26.
+
+### Package versions
+
+| Package | Old | New |
+|---|---|---|
+| `@learningnodes/elen-core` | 0.4.0 | 0.4.0 (unchanged, not republished) |
+| `@learningnodes/elen` (sdk-ts) | 0.4.0 | 0.5.0 |
+| `@learningnodes/elen-consolidator` | 0.4.0 | 0.5.0 |
+| `@learningnodes/elen-local-api` | 0.4.0 | 0.5.0 |
+| `@learningnodes/elen-mcp` | 0.4.0 | 0.5.0 |
 
 ## 0.4.0 — 2026-10-19
 
