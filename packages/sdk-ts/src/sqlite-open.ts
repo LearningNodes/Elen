@@ -1,4 +1,5 @@
 import type Database from 'better-sqlite3';
+import { assertSupportedNode } from './node-support';
 
 /** Open native SQLite with WAL + busy timeout for multi-client safety. */
 export function configureSqliteDatabase(db: Database.Database): void {
@@ -13,6 +14,7 @@ type DatabaseConstructor = new (path: string) => Database.Database;
  * Migrate to node:sqlite once all clients are on Node 22+.
  */
 export function loadBetterSqlite3(): DatabaseConstructor {
+  assertSupportedNode();
   try {
     // eslint-disable-next-line @typescript-eslint/no-require-imports
     const mod = require('better-sqlite3');

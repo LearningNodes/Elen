@@ -1,3 +1,7 @@
+if (!Number.isFinite(Number(process.versions.napi)) || Number(process.versions.napi) < 10) {
+    console.error(`Elen needs Node.js 22.14 or newer. You are running ${process.version}. Install a current Node.js release from https://nodejs.org and start Elen again.`);
+    process.exit(1);
+}
 const Database = require('better-sqlite3');
 const path = require('path');
 const db = new Database(path.join(require('os').homedir(), '.elen', 'decisions.db'), { readonly: true });

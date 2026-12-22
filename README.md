@@ -72,6 +72,8 @@ console.log(newDecision.decision_id); // dec:FRN-a1b2c3 - Frozen, queryable
 
 Add Elen as an MCP server — your agent gets tools with descriptions that tell it when to use them. No SDK required.
 
+Requires Node.js 22.14 or newer.
+
 ```json
 {
   "mcpServers": {

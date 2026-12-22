@@ -206,6 +206,7 @@ export * from './project-resolve';
 export * from './resolve-credentials';
 export * from './similarity';
 export * from './sqlite-open';
+export * from './node-support';
 export type { ExportBundle } from './admin';
 export * from './sync/content-hash';
 export * from './sync/sync-engine';

@@ -4,6 +4,9 @@
     "description": "Lightweight read-only HTTP API that exposes your local Elen decisions.db for the cloud dashboard",
     "main": "index.js",
     "license": "AGPL-3.0",
+    "engines": {
+        "node": ">=22.14.0"
+    },
     "scripts": {
         "start": "node index.js"
     },
@@ -11,7 +14,7 @@
         "elen-local-api": "./index.js"
     },
     "dependencies": {
-        "better-sqlite3": "^11.7.0",
+        "better-sqlite3": "^12.11.1",
         "cors": "^2.8.5",
         "express": "^4.21.0"
     },

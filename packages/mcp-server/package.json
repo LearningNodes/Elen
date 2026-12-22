@@ -24,6 +24,9 @@
   },
   "mcpName": "com.learningnodes/elen",
   "license": "AGPL-3.0",
+  "engines": {
+    "node": ">=22.14.0"
+  },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
@@ -47,7 +50,7 @@
     "express": "^5.2.1"
   },
   "devDependencies": {
-    "better-sqlite3": "^11.7.0",
+    "better-sqlite3": "^12.11.1",
     "@types/better-sqlite3": "^7.6.13",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
