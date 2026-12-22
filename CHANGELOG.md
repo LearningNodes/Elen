@@ -2,6 +2,17 @@
 
 All notable changes to Elen packages are documented here.
 
+## Unreleased
+
+### Changed
+
+- **SQLite driver** (`sdk-ts`, `mcp-server`, `consolidator`, `local-api`): `better-sqlite3` 11 to 12. The driver has ready-made binaries for Node.js 22, 24 and 26, so installing Elen on these versions needs no compiler.
+- **Node.js 22.14 or newer is required.** On an older version Elen stops at start-up with a message that says so.
+
+### Added
+
+- **CI**: the tests run on Linux, Windows and macOS with Node.js 22, 24 and 26.
+
 ## 0.4.0 — 2026-10-19
 
 ### Added

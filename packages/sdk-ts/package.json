@@ -2,6 +2,9 @@
   "name": "@learningnodes/elen",
   "version": "0.4.0",
   "license": "AGPL-3.0",
+  "engines": {
+    "node": ">=22.14.0"
+  },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
@@ -11,7 +14,7 @@
   },
   "dependencies": {
     "@learningnodes/elen-core": "^0.4.0",
-    "better-sqlite3": "^11.7.0",
+    "better-sqlite3": "^12.11.1",
     "nanoid": "^5.1.4"
   },
   "devDependencies": {

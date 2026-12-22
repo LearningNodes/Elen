@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import './require-supported-node';
 import { mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { Elen, resolveProjectId, ProjectResolveError, resolveCredentials } from '@learningnodes/elen';

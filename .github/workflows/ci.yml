@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        node: [22, 24, 26]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: packages/core
+        working-directory: packages/core
+        run: |
+          npm ci
+          npm run build
+          npm test
+      - name: packages/sdk-ts
+        working-directory: packages/sdk-ts
+        run: |
+          npm ci
+          npm run build
+          npm test
+      - name: packages/consolidator
+        working-directory: packages/consolidator
+        run: npm ci
+      - name: packages/mcp-server
+        working-directory: packages/mcp-server
+        run: |
+          npm ci
+          npm run build
+          npm test
+      - name: packages/local-api
+        working-directory: packages/local-api
+        run: npm ci
+      - name: packages/consolidator sqlite
+        working-directory: packages/consolidator
+        run: node -e "const Database = require('better-sqlite3'); const db = new Database(':memory:'); console.log(db.prepare('select 1').get());"
+      - name: packages/local-api sqlite
+        working-directory: packages/local-api
+        run: node -e "const Database = require('better-sqlite3'); const db = new Database(':memory:'); console.log(db.prepare('select 1').get());"
